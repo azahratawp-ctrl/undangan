@@ -1,0 +1,91 @@
+/* Luxury Gold theme */
+:root{
+  --bg:#0b1020;
+  --card:#0f1724;
+  --muted:#9aa4b2;
+  --gold:#d4af37;
+  --accent:#2b2b38;
+}
+*{box-sizing:border-box}
+body,html{margin:0;padding:0;height:100%;font-family: "Playfair Display", Georgia, serif;background:linear-gradient(180deg,#07070b 0%, #0b1020 100%);color:#f7f7f8}
+
+/* COVER */
+.cover{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;z-index:999;background:linear-gradient(180deg, rgba(2,6,23,0.6), rgba(2,6,23,0.6));backdrop-filter: blur(2px)}
+.cover-bg{position:absolute;inset:0;object-fit:cover;width:100%;height:100%;opacity:0.45;filter:grayscale(10%) contrast(0.9)}
+.cover-card{position:relative;background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(4,4,10,0.4));padding:36px 44px;border-radius:14px;border:1px solid rgba(212,175,55,0.12);text-align:center;box-shadow:0 30px 80px rgba(0,0,0,0.6)}
+.cover-title{font-size:46px;margin:0;color:var(--gold);letter-spacing:1px}
+.cover-sub{color:var(--muted);margin-top:8px;margin-bottom:16px}
+.tip{color:#bdbdbd;font-size:13px;margin-top:8px}
+
+/* hidden main */
+.hidden{display:none}
+
+/* topbar */
+.topbar{display:flex;justify-content:space-between;align-items:center;padding:14px 22px;background:transparent;position:sticky;top:0;z-index:80}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:52px;height:52px;border-radius:12px;background:linear-gradient(135deg,var(--gold),rgba(212,175,55,0.5));display:flex;align-items:center;justify-content:center;font-weight:800;color:#111}
+.brand-text .name{font-weight:700;color:#fff}
+.brand-text .tag{font-size:12px;color:var(--muted)}
+.top-actions{display:flex;gap:12px;align-items:center}
+.icon{background:transparent;border:0;color:#fff;font-size:18px;cursor:pointer}
+.wa{background:var(--gold);color:#081018;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+
+/* container */
+main{max-width:980px;margin:28px auto;padding:20px}
+
+/* hero */
+.hero{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:28px;border-radius:12px;border:1px solid rgba(255,255,255,0.03);box-shadow:0 10px 40px rgba(8,8,16,0.6);text-align:center}
+.opening{font-family:"Playfair Display", serif;font-size:28px;color:var(--gold);margin:8px 0}
+.opening-sub{color:var(--muted);margin-top:8px}
+.verse{color:#dfe7ef;margin-top:10px;font-style:italic}
+
+/* info */
+.info-grid{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.info-card{background:rgba(255,255,255,0.02);padding:18px;border-radius:12px;min-width:260px;box-shadow:0 10px 30px rgba(0,0,0,0.5);border:1px solid rgba(255,255,255,0.02)}
+.person-name{font-size:20px;color:#fff;font-weight:700;margin-top:6px}
+
+/* date / countdown */
+.date-cards{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.date-card{background:linear-gradient(180deg, rgba(212,175,55,0.06), rgba(212,175,55,0.02));padding:14px;border-radius:10px;border:1px solid rgba(212,175,55,0.06);min-width:220px;text-align:center;color:#fff}
+.date-card .label{color:var(--muted);font-size:13px}
+.date-card .value{font-weight:700;margin-top:6px}
+.countdown{display:flex;gap:10px;justify-content:center;margin-top:18px}
+.cd{background:rgba(0,0,0,0.45);padding:12px 14px;border-radius:10px;color:var(--gold);text-align:center;min-width:74px}
+.cd small{display:block;color:#f2e8c9;margin-top:6px;font-size:12px}
+
+/* map / gallery / forms */
+.content{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;margin-top:18px;border:1px solid rgba(255,255,255,0.03)}
+.map-row{display:flex;gap:12px;align-items:flex-start;flex-wrap:wrap}
+.maps{flex:1;min-width:260px;border-radius:10px;border:0;box-shadow:0 10px 30px rgba(0,0,0,0.5)}
+.map-actions{min-width:220px;display:flex;flex-direction:column;gap:10px}
+.btn{background:var(--gold);color:#081018;padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:700}
+.btn-outline{border:2px solid var(--gold);color:var(--gold);padding:8px 12px;border-radius:10px;text-decoration:none;display:inline-block;text-align:center}
+
+/* gallery */
+.gallery{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.gallery img{width:220px;height:140px;object-fit:cover;border-radius:8px;cursor:pointer;border:2px solid rgba(255,255,255,0.02)}
+.lightbox{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,0.75);z-index:200;opacity:0;pointer-events:none;transition:.18s}
+.lightbox.show{opacity:1;pointer-events:auto}
+.lightbox img{max-width:90%;max-height:80%;border-radius:8px}
+#lb-close{position:absolute;top:18px;right:18px;background:transparent;border:0;color:white;font-size:22px;cursor:pointer}
+
+/* gift */
+.bank{display:flex;justify-content:space-between;align-items:center;padding:14px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border:1px solid rgba(212,175,55,0.06)}
+.bank-name{font-weight:700;color:#fff}
+.bank-rek{font-size:18px;color:#f8f1d6;letter-spacing:2px; margin-top:6px}
+.bank-owner{color:var(--muted);font-size:13px;margin-top:6px}
+
+/* rsvp */
+.rsvp-form input,.rsvp-form textarea,.rsvp-form select{width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.03);background:rgba(255,255,255,0.02);color:#fff}
+.rsvp-actions{display:flex;gap:8px;align-items:center}
+.rsvp-list{margin-top:12px;color:var(--muted)}
+
+/* footer */
+.footer{text-align:center;color:var(--muted);padding:22px}
+
+/* responsive */
+@media (max-width:900px){
+  .info-grid{flex-direction:column}
+  .map-row{flex-direction:column}
+  .gallery img{width:45vw;height:28vw}
+}

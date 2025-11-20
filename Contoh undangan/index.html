@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tiara & Muhammad</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: #fff5fb;
+      color:#333;
+    }
+    .cover {
+      background: url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1000&q=80");
+      background-size: cover;
+      background-position: center;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      color:white;
+    }
+    .cover-title {
+      font-family: 'Great Vibes', cursive;
+      font-size: 60px;
+      margin-bottom: 20px;
+      text-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    }
+    .btn {
+      padding:12px 26px;
+      background:#ff5da7;
+      color:white;
+      text-decoration:none;
+      border-radius:8px;
+      font-weight:bold;
+    }
+    .section {
+      max-width:900px;
+      margin:40px auto;
+      background:white;
+      padding:30px;
+      border-radius:12px;
+      box-shadow:0 6px 20px rgba(0,0,0,0.1);
+    }
+    h2.title {
+      font-family:'Great Vibes', cursive;
+      font-size:40px;
+      text-align:center;
+      margin-bottom:10px;
+      color:#ff5da7;
+    }
+    .countdown {
+      font-size:24px;
+      text-align:center;
+      margin-top:15px;
+      font-weight:bold;
+    }
+    .maps {
+      width:100%;
+      height:250px;
+      border-radius:10px;
+      margin-top:15px;
+    }
+    .gallery {
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:10px;
+      margin-top:20px;
+    }
+    .gallery img {
+      width:100%;
+      border-radius:10px;
+    }
+    input, textarea {
+      width:100%;
+      padding:14px;
+      border-radius:8px;
+      border:1px solid #ccc;
+      margin-bottom:12px;
+    }
+    button {
+      padding:12px 22px;
+      background:#ff5da7;
+      border:0;
+      color:white;
+      border-radius:8px;
+      font-weight:bold;
+      cursor:pointer;
+    }
+    footer {
+      text-align:center;
+      padding:20px;
+      color:#777;
+      margin-bottom:40px;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ===================== -->
+<!-- COVER -->
+<!-- ===================== -->
+<section class="cover" id="cover">
+  <div class="wedding-invitation">Wedding Invitation</div>
+  <div class="cover-title">
+    <div class="couple-names">Putra & Putri</div>
+  </div>
+  <div class="address">Kepada Yth Bapak/Ibu/Saudara/i</div>
+  <div class="guest-name">[Nama Tamu Undangan]</div>
+  <a href="#opening" class="btn">Buka Undangan</a>
+</section>
+
+
+<!-- OPENING -->
+<section class="section" id="opening">
+  <h2 class="title">Undangan Pernikahan</h2>
+  <p style="text-align:center;">
+    Dengan memohon rahmat dan ridho Allah SWT,  
+    kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir
+    pada acara pernikahan kami.
+  </p>
+</section>
+
+
+<!-- IDENTITAS PENGANTIN -->
+<section class="section">
+  <h2 class="title">Bismillah</h2>
+
+  <h3 style="text-align:center;">Pengantin Pria</h3>
+  <p style="text-align:center;">
+    <b>Putra</b><br>
+    Putra dari Bapak Ahmad & Ibu Siti
+  </p>
+
+  <h3 style="text-align:center;margin-top:30px;">Pengantin Wanita</h3>
+  <p style="text-align:center;">
+    <b>Putri</b><br>
+    Putri dari Bapak Budi & Ibu Ani
+  </p>
+</section>
+
+
+<!-- JADWAL -->
+<section class="section">
+  <h2 class="title">Detail Acara</h2>
+
+  <p style="text-align:center;">
+    <b>Akad:</b><br>
+    20 Desember 2025 – 10.00 WIB
+  </p>
+
+  <p style="text-align:center;margin-top:20px;">
+    <b>Resepsi:</b><br>
+    20 Desember 2025 – 12.30 WIB
+  </p>
+
+  <div class="countdown" id="countdown"></div>
+</section>
+
+
+<!-- LOKASI -->
+<section class="section">
+  <h2 class="title">Lokasi Acara</h2>
+  <p style="text-align:center;">Gedung Serbaguna Depok</p>
+
+  <iframe class="maps"
+    src="https://maps.app.goo.gl/8XAfDJ5GabtWWbBC8"
+    loading="lazy">
+  </iframe>
+
+  <p style="text-align:center;margin-top:10px;">
+    <a class="btn" href="https://maps.app.goo.gl/8XAfDJ5GabtWWbBC8" target="_blank">
+      Buka di Google Maps
+    </a>
+  </p>
+</section>
+
+
+<!-- GALERI -->
+<section class="section">
+  <h2 class="title">Galeri</h2>
+
+  <div class="gallery">
+    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?crop=faces&fit=crop&q=80" />
+    <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?crop=faces&fit=crop&q=80" />
+    <img src="https://images.unsplash.com/photo-1524850011237-953d3ac123ad?crop=faces&fit=crop&q=80" />
+    <img src="https://images.unsplash.com/photo-1504208434309-cb69f4fe52b0?crop=faces&fit=crop&q=80" />
+  </div>
+</section>
+
+
+<!-- DIGITAL GIFT -->
+<section class="section">
+  <h2 class="title">Wedding Gift</h2>
+  <p style="text-align:center;">
+    Terima kasih atas doa dan restu yang diberikan.
+  </p>
+
+  <div style="text-align:center;margin-top:20px;">
+    <button onclick="copyToClipboard('Bank BCA\n1234567890\na.n Tiara')" style="padding:10px 20px; cursor:pointer; font-size:16px;">Salin Detail Rekening</button>
+  </div>
+</section>
+
+<script>
+function copyToClipboard(text) {
+  navigator.clipboard.writeText(text).then(function() {
+    alert('Detail rekening berhasil disalin!');
+  }, function(err) {
+    console.error('Gagal menyalin: ', err);
+  });
+}
+</script>
+
+
+
+<!-- RSVP -->
+<section class="section">
+  <h2 class="title">Konfirmasi Kehadiran</h2>
+
+  <form>
+    <input type="text" placeholder="Nama Anda">
+    <select>
+      <option>Hadir</option>
+      <option>Tidak bisa hadir</option>
+    </select>
+    <button type="button">Kirim</button>
+  </form>
+</section>
+
+
+<footer>
+  Semoga kita semua selalu dalam lindungan Allah SWT.  
+  <br>Putra & Putri
+</footer>
+
+
+<!-- Countdown Script -->
+<script>
+  const eventDate = new Date("2025-12-20 10:00:00").getTime();
+
+  setInterval(() => {
+    const now = new Date().getTime();
+    const diff = eventDate - now;
+
+    const d = Math.floor(diff/(1000*60*60*24));
+    const h = Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+    const m = Math.floor((diff%(1000*60*60))/(1000*60));
+    const s = Math.floor((diff%(1000*60))/1000);
+
+    document.getElementById("countdown").innerHTML =
+      `${d} hari, ${h} jam, ${m} menit, ${s} detik`;
+
+  }, 1000);
+</script>
+
+</body>
+</html>
+
